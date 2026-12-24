@@ -7,22 +7,27 @@
 
 ```bash
 pip install allure-pytest
+```
   
 2. Установить Allure report:
    - на странице релизов Allure [github.com] (https://github.com/allure-framework/allure2/releases) скачать zip архив последней версии;
    - распаковать архив в удобное место;
    - добавить путь к bin в переменную среды Path;
    - Проверка: 
-   ```bash allure --version
+   ```bash 
+   allure --version
+   ```
 
 ## Запуск тестов для формирования отчёта
    Из корня проекта выполнить:
    ```bash
    pytest --alluredir=./allure-results
+   ```
  
 ## Просмотр сформированного отчёта
    Для просмотра отчета ввести команду: 
    ```bash
    allure serve allure-results
+   ```
    Сгенерируется отчёт о тестах.
    Отчёт соберётся и автоматически откроется в браузере. Сервер временный: после остановки команды (Ctrl+C) он закрывается.
